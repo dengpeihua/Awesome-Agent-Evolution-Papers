@@ -4,6 +4,16 @@
 
 按首次发表时间倒序。理由来自当前标题／摘要筛选规则，不是全文核验结论。大厂、会议、引用量是独立的关注标记。
 
+<a id="paper-2612-02298"></a>
+
+## WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents
+
+- **首次发表：** 2026-12-01
+- **收录理由：** 涉及长程、多步语言 Agent 任务，摘要提供模型训练依据。
+- **主题依据（标题／摘要）：** WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents
+- **训练依据（摘要）：** Fine-tuning Qwen3.5-9B and Qwen3.5-27B solely on 733 verified WebRelay trajectories lifts strict success from 10.3% and 14.7% to 35.0% and 57.3%, placing the 27B model within the frontier range, and these gains transfer to three external web benchmarks.
+- **依据来源：** [arXiv 原始记录](https://arxiv.org/abs/2612.02298v1)；标题／摘要自动筛选，非全文核验。
+
 <a id="paper-2611-30965"></a>
 
 ## Beyond Self-Consistency: Recursive Self-Improvement at Test Time

@@ -24,10 +24,10 @@ configure an enterprise WeChat group webhook, and enable GitHub sync.
 
 | Metric | Count |
 | --- | ---: |
-| Total papers | 61 |
+| Total papers | 62 |
 | Recursive Self-Improvement | 22 |
-| Long-Horizon Agents | 38 |
-| Daily archives | 15 |
+| Long-Horizon Agents | 39 |
+| Daily archives | 16 |
 
 ## 📚 Table of Contents
 
@@ -47,13 +47,15 @@ configure an enterprise WeChat group webhook, and enable GitHub sync.
 
 | Paper | Published | Venue | Why it matters | Metrics |
 | --- | --- | --- | --- | --- |
+| [SEAR: Self-Evolving Agentic Robotics](https://arxiv.org/abs/2610.18792v1) | 2026-10-13 | arXiv | 📈 Highly cited | Citations: 10 (Semantic Scholar) |
 | [MOPD-Router: Rethinking Teacher Routing in Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2609.30837v2) | 2026-09-25 | arXiv.org | 🏢 Industry: Alibaba | [GitHub ★ n/a](https://github.com/TURLEing/MOPD-Router)<br>Citations: 2 (Semantic Scholar) |
 | [From Final Artifacts to Trajectories: Retrospective Process Supervision for Evidence-Grounded Long-Form Generation](https://arxiv.org/abs/2608.30461v1) | 2026-08-31 | Conference on Empirical Methods in Natural Language Processing | 🏅 Selected top venue: Conference on Empirical Methods in Natural Language Processing<br>📣 Acceptance first observed: 2026-11-25 (actual acceptance date unverified) | Citations: 0 (Semantic Scholar) |
-| [TurnOPD: Making On-Policy Distillation Turn-Aware for Efficient Long-Horizon Agent Training](https://arxiv.org/abs/2607.05804v2) | 2026-07-07 | arXiv.org | 📈 Highly cited | Citations: 32 (Semantic Scholar) |
-| [Open-SWE-Traces: Advancing Dual-Mode Multilingual Distillation for Software Engineering Agents](https://arxiv.org/abs/2606.16038v1) | 2026-06-14 | Conference on Empirical Methods in Natural Language Processing | 📈 Highly cited<br>🏅 Selected top venue: Conference on Empirical Methods in Natural Language Processing<br>📣 Acceptance first observed: 2026-11-25 (actual acceptance date unverified) | Citations: 13 (Semantic Scholar) |
-| [$\boldsymbol{f}$-OPD: Stabilizing Long-Horizon On-Policy Distillation with Freshness-Aware Control](https://arxiv.org/abs/2605.17862v2) | 2026-05-18 | NeurIPS 2026 | 🏆 CCF-A: NeurIPS 2026<br>📣 Acceptance first observed: 2026-10-21 (actual acceptance date unverified) | Citations: 9 (Semantic Scholar) |
+| [TurnOPD: Making On-Policy Distillation Turn-Aware for Efficient Long-Horizon Agent Training](https://arxiv.org/abs/2607.05804v2) | 2026-07-07 | arXiv.org | 📈 Highly cited | Citations: 35 (Semantic Scholar) |
+| [Open-SWE-Traces: Advancing Dual-Mode Multilingual Distillation for Software Engineering Agents](https://arxiv.org/abs/2606.16038v1) | 2026-06-14 | Conference on Empirical Methods in Natural Language Processing | 📈 Highly cited<br>🏅 Selected top venue: Conference on Empirical Methods in Natural Language Processing<br>📣 Acceptance first observed: 2026-11-25 (actual acceptance date unverified) | Citations: 17 (Semantic Scholar) |
+| [DeNovoSWE: Scaling Long-Horizon Environments for Generating Entire Repositories from Scratch](https://arxiv.org/abs/2606.10728v2) | 2026-06-09 | arXiv.org | 📈 Highly cited | Citations: 11 (Semantic Scholar) |
+| [$\boldsymbol{f}$-OPD: Stabilizing Long-Horizon On-Policy Distillation with Freshness-Aware Control](https://arxiv.org/abs/2605.17862v2) | 2026-05-18 | NeurIPS 2026 | 📈 Highly cited<br>🏆 CCF-A: NeurIPS 2026<br>📣 Acceptance first observed: 2026-10-21 (actual acceptance date unverified) | Citations: 10 (Semantic Scholar) |
 | [Recursive Models for Long-Horizon Reasoning](https://arxiv.org/abs/2603.02112v2) | 2026-03-02 | arXiv.org | 📈 Highly cited | Citations: 10 (Semantic Scholar) |
-| [FT-Dojo: Towards Autonomous LLM Fine-Tuning with Language Agents](https://arxiv.org/abs/2603.01712v2) | 2026-03-02 | arXiv.org | 📈 Highly cited | Citations: 14 (Semantic Scholar) |
+| [FT-Dojo: Towards Autonomous LLM Fine-Tuning with Language Agents](https://arxiv.org/abs/2603.01712v2) | 2026-03-02 | arXiv.org | 📈 Highly cited | Citations: 15 (Semantic Scholar) |
 | [ProductResearch: Training E-Commerce Deep Research Agents via Multi-Agent Synthetic Trajectory Distillation](https://arxiv.org/abs/2602.23716v1) | 2026-02-27 | Annual Meeting of the Association for Computational Linguistics | 🏆 CCF-A: Annual Meeting of the Association for Computational Linguistics<br>📣 Acceptance first observed: 2026-11-25 (actual acceptance date unverified) | Citations: 3 (Semantic Scholar) |
 | [Context as a Tool: Context Management for Long-Horizon SWE-Agents](https://arxiv.org/abs/2512.22087v1) | 2025-12-26 | Annual Meeting of the Association for Computational Linguistics | 📈 Highly cited<br>🏆 CCF-A: Annual Meeting of the Association for Computational Linguistics<br>📣 Acceptance first observed: 2026-11-25 (actual acceptance date unverified) | Citations: 61 (Semantic Scholar) |
 | [GUI-ReWalk: Massive Data Generation for GUI Agent via Stochastic Exploration and Intent-Aware Reasoning](https://arxiv.org/abs/2509.15738v1) | 2025-09-19 | Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence | 📈 Highly cited<br>🏆 CCF-A: Proceedings of the Thirty-Fifth International Joint Conference on Artificial Intelligence<br>📣 Acceptance first observed: 2026-10-21 (actual acceptance date unverified) | Citations: 13 (Semantic Scholar) |
@@ -66,6 +68,7 @@ configure an enterprise WeChat group webhook, and enable GitHub sync.
 
 | Month | Papers | Recursive Self-Improvement | Long-Horizon Agents |
 | --- | ---: | ---: | ---: |
+| [2026-12](papers/2026/12/README.md) | 1 | 0 | 1 |
 | [2026-11](papers/2026/11/README.md) | 7 | 3 | 4 |
 | [2026-10](papers/2026/10/README.md) | 17 | 12 | 5 |
 | [2026-09](papers/2026/09/README.md) | 9 | 2 | 6 |
@@ -87,6 +90,7 @@ configure an enterprise WeChat group webhook, and enable GitHub sync.
 
 | Published | Track | Paper | 收录理由 | Links |
 | --- | --- | --- | --- | --- |
+| 2026-12-01 | Long-Horizon Agents | [WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents](https://arxiv.org/abs/2612.02298v1) | 涉及长程、多步语言 Agent 任务，摘要提供模型训练依据。 [具体依据](data/inclusion_reasons.md#paper-2612-02298) | [Paper](https://arxiv.org/abs/2612.02298v1) / [PDF](https://arxiv.org/pdf/2612.02298v1) |
 | 2026-11-23 | Recursive Self-Improvement | [Beyond Self-Consistency: Recursive Self-Improvement at Test Time](https://arxiv.org/abs/2611.30965v1) | 涉及语言模型／Agent 的自我改进，摘要提供模型训练依据。 [具体依据](data/inclusion_reasons.md#paper-2611-30965) | [Paper](https://arxiv.org/abs/2611.30965v1) / [PDF](https://arxiv.org/pdf/2611.30965v1) |
 | 2026-11-19 | Long-Horizon Agents | [ACE-Brain-0.7: Learning Execution-Grounded Reasoning for Embodied Agents](https://arxiv.org/abs/2611.26519v1) | 涉及长程、多步语言 Agent 任务，摘要提供模型训练依据。 [具体依据](data/inclusion_reasons.md#paper-2611-26519) | [Paper](https://arxiv.org/abs/2611.26519v1) / [PDF](https://arxiv.org/pdf/2611.26519v1) |
 | 2026-11-17 | Recursive Self-Improvement | [RSI-Prime: Training Models to Train Models](https://arxiv.org/abs/2611.23138v1) | 涉及语言模型／Agent 的自我改进，摘要提供模型训练依据。 [具体依据](data/inclusion_reasons.md#paper-2611-23138) | [Paper](https://arxiv.org/abs/2611.23138v1) / [PDF](https://arxiv.org/pdf/2611.23138v1) |
@@ -116,10 +120,10 @@ configure an enterprise WeChat group webhook, and enable GitHub sync.
 | 2026-09-29 | Long-Horizon Agents | [SkillGym: Training Skill-Use Agents with Automatic Verifiable Environment Generation](https://arxiv.org/abs/2609.37539v1) | 涉及长程、多步语言 Agent 任务，摘要提供模型训练依据。 [具体依据](data/inclusion_reasons.md#paper-2609-37539) | [Paper](https://arxiv.org/abs/2609.37539v1) / [PDF](https://arxiv.org/pdf/2609.37539v1) |
 | 2026-09-29 | Recursive Self-Improvement | [Train Ahead, Distill Back: Bootstrapping On-Policy Self-Distillation for Large Language Models](https://arxiv.org/abs/2609.37132v1) | 涉及语言模型／Agent 的自我改进，摘要提供模型训练依据。 [具体依据](data/inclusion_reasons.md#paper-2609-37132) | [Paper](https://arxiv.org/abs/2609.37132v1) / [PDF](https://arxiv.org/pdf/2609.37132v1) |
 | 2026-09-27 | Long-Horizon Agents | [Dense Is Not Enough: Hierarchical Supervision Allocation for Long-Horizon On-Policy Distillation](https://arxiv.org/abs/2609.33409v1) | 涉及长程、多步语言 Agent 任务，摘要提供模型训练依据。 [具体依据](data/inclusion_reasons.md#paper-2609-33409) | [Paper](https://arxiv.org/abs/2609.33409v1) / [PDF](https://arxiv.org/pdf/2609.33409v1) |
-| 2026-09-25 | Explicitly Requested Papers | [MOPD-Router: Rethinking Teacher Routing in Multi-Teacher On-Policy Distillation](https://arxiv.org/abs/2609.30837v2) | 用户指定补充论文，且通过当前排除规则。 [具体依据](data/inclusion_reasons.md#paper-2609-30837) | [Paper](https://arxiv.org/abs/2609.30837v2) / [PDF](https://arxiv.org/pdf/2609.30837v2) |
 
 ## 🗓️ Daily Archive
 
+- [2026-12-03](papers/2026/12/2026-12-03.md)
 - [2026-11-25](papers/2026/11/2026-11-25.md)
 - [2026-10-21](papers/2026/10/2026-10-21.md)
 - [2026-10-14](papers/2026/10/2026-10-14.md)
