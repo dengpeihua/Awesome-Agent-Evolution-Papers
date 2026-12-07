@@ -4,6 +4,16 @@
 
 按首次发表时间倒序。理由来自当前标题／摘要筛选规则，不是全文核验结论。大厂、会议、引用量是独立的关注标记。
 
+<a id="paper-2612-04896"></a>
+
+## PAT: A Local Physical Agent That Teaches Its Own VLA
+
+- **首次发表：** 2026-12-03
+- **收录理由：** 涉及长程、多步语言 Agent 任务，摘要提供模型训练依据。
+- **主题依据（标题／摘要）：** Vision-language-action (VLA) models follow language commands across many scenes, yet struggle with vague or knowledge-intensive instructions, multi-step tasks and recovery.
+- **训练依据（摘要）：** Specifically, executor self-bootstrapping teaches the VLA to carry out the orchestrator's subgoals, and orchestrator distillation trains a local vision-language model to serve as the orchestrator so that the agent needs no cloud API.
+- **依据来源：** [arXiv 原始记录](https://arxiv.org/abs/2612.04896v1)；标题／摘要自动筛选，非全文核验。
+
 <a id="paper-2612-02298"></a>
 
 ## WebRelay: Plan-First Synthesis of Verifiable Long-Horizon Tasks for Browser Agents
