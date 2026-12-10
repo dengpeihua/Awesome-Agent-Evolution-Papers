@@ -4,6 +4,16 @@
 
 按首次发表时间倒序。理由来自当前标题／摘要筛选规则，不是全文核验结论。大厂、会议、引用量是独立的关注标记。
 
+<a id="paper-2612-13269"></a>
+
+## EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems
+
+- **首次发表：** 2026-12-08
+- **收录理由：** 涉及语言模型／Agent 的自我改进，摘要提供模型训练依据。
+- **主题依据（标题／摘要）：** EvoUSR: Self-Evolving Expert Teachers for Low-Resource User Simulation in Recommender Systems
+- **训练依据（摘要）：** We introduce EvoUSR, which instead spends limited behavior feedback on reusable decision rules for a frozen teacher LLM, whose labels on unlabeled scenarios then train a lightweight student.
+- **依据来源：** [arXiv 原始记录](https://arxiv.org/abs/2612.13269v1)；标题／摘要自动筛选，非全文核验。
+
 <a id="paper-2612-04896"></a>
 
 ## PAT: A Local Physical Agent That Teaches Its Own VLA
@@ -211,8 +221,8 @@
 - **首次发表：** 2026-10-13
 - **收录理由：** 涉及语言模型／Agent 的自我改进，摘要提供模型训练依据。
 - **主题依据（标题／摘要）：** SEAR: Self-Evolving Agentic Robotics
-- **训练依据（摘要）：** The framework runs an agent in three modes: it writes code that becomes the policy (code-as-policy), acts live in the control loop (agent-as-policy), or works as a researcher that fine-tunes a vision-language-action model (auto-research).
-- **依据来源：** [arXiv 原始记录](https://arxiv.org/abs/2610.18792v1)；标题／摘要自动筛选，非全文核验。
+- **训练依据（摘要）：** It writes code that becomes the policy (code-as-policy), acts live in the control loop (agent-as-policy), or works as a researcher that fine-tunes a vision-language-action model (auto-research).
+- **依据来源：** [arXiv 原始记录](https://arxiv.org/abs/2610.18792v2)；标题／摘要自动筛选，非全文核验。
 
 <a id="paper-2610-12190"></a>
 

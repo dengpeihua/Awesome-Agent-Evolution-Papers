@@ -1,6 +1,9 @@
 {
   "last_successful_run_at": "2026-12-07T09:49:12.904805+08:00",
-  "last_attempt_at": "2026-12-07T09:49:12.904805+08:00",
-  "pending_paper_ids": [],
+  "last_attempt_at": "2026-12-10T09:32:44.658445+08:00",
+  "pending_paper_ids": [
+    "2612.13269",
+    "2608.01827"
+  ],
   "discovery_revision": "arxiv-647b5f720dd49e82"
 }
