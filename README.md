@@ -27,7 +27,7 @@ configure an enterprise WeChat group webhook, and enable GitHub sync.
 | Total papers | 64 |
 | Recursive Self-Improvement | 23 |
 | Long-Horizon Agents | 40 |
-| Daily archives | 18 |
+| Daily archives | 19 |
 
 ## 📚 Table of Contents
 
@@ -124,6 +124,7 @@ configure an enterprise WeChat group webhook, and enable GitHub sync.
 
 ## 🗓️ Daily Archive
 
+- [2026-12-11](papers/2026/12/2026-12-11.md)
 - [2026-12-10](papers/2026/12/2026-12-10.md)
 - [2026-12-07](papers/2026/12/2026-12-07.md)
 - [2026-12-03](papers/2026/12/2026-12-03.md)
